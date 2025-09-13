@@ -1,0 +1,22 @@
+# for a description of available keys, see https://github.com/typst/packages/?tab=readme-ov-file#package-format
+
+[package]
+name = "pause"
+version = "0.1.0"
+entrypoint = "src/lib.typ"
+authors = ["Kyle Huggins <kyle@huggins.io>"]
+license = "Unlicense"
+description = "A simple résumé and cover letter."
+homepage = "https://huggins.dev/pause"
+repository = "https://github.com/hugginsio/pause"
+keywords = ["resume"]
+categories = ["cv"]
+exclude = [
+  ".github",
+  "Taskfile.yaml",
+]
+
+[template]
+path = "template"
+entrypoint = "main.typ"
+thumbnail = "thumbnail.png"

@@ -1,0 +1,16 @@
+# https://taskfile.dev
+# yaml-language-server: $schema=https://taskfile.dev/schema.json
+
+version: 3
+
+tasks:
+  compile-pdf:
+    desc: "Compile example as pdf"
+    preconditions:
+      - which typst
+    sources:
+      - "example.typ"
+      - "src/**.typ"
+    generates:
+      - "example.pdf"
+    cmd: "typst compile example.typ --format pdf"
